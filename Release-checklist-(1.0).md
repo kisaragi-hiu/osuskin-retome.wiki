@@ -1,7 +1,7 @@
-- [ ] Render
-  - [ ] Traditional Chinese
-  - [ ] Japanese
-  - [ ] English
+- [x] Render
+  - [x] Traditional Chinese
+  - [x] Japanese
+  - [x] English
 - [ ] Test elements
 - [ ] Write changelog
 - [ ] Record gameplay
