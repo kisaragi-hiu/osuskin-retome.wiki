@@ -1,0 +1,17 @@
+- [ ] Render
+  - [ ] Traditional Chinese
+  - [ ] Japanese
+  - [ ] English
+- [ ] Test elements
+- [ ] Write changelog
+- [ ] Record gameplay
+- [ ] Take screenshots
+  - [ ] Fail screen
+  - [ ] Pause screen
+  - [ ] Mods
+  - [ ] Song select (with mode selection open)
+  - [ ] Song select
+  - [ ] Ranking screen
+  - [ ] CTB ✕ 2
+  - [ ] STD ✕ 3
+  - [ ] Spinner
