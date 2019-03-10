@@ -1,1 +1,1 @@
-Welcome to the osuskin-retome wiki!
+Documents for Retome.
