@@ -15,3 +15,5 @@
   - [x] CTB ✕ 2
   - [x] STD ✕ 3
   - [ ] Spinner
+- [ ] (Request to) move forum post out of WIP
+- [ ] Submit to skinhouse for review
