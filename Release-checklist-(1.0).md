@@ -3,7 +3,7 @@
   - [x] Japanese
   - [x] English
 - [x] Test elements
-- [ ] Write changelog
+- [x] Write changelog
 - [ ] Record gameplay
 - [x] Take screenshots
   - [x] Fail screen
