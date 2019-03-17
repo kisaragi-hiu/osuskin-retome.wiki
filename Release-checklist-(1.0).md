@@ -2,7 +2,7 @@
   - [x] Traditional Chinese
   - [x] Japanese
   - [x] English
-- [ ] Test elements
+- [x] Test elements
 - [ ] Write changelog
 - [ ] Record gameplay
 - [ ] Take screenshots
