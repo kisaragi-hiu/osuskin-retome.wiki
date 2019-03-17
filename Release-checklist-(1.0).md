@@ -5,13 +5,13 @@
 - [x] Test elements
 - [ ] Write changelog
 - [ ] Record gameplay
-- [ ] Take screenshots
-  - [ ] Fail screen
-  - [ ] Pause screen
-  - [ ] Mods
-  - [ ] Song select (with mode selection open)
-  - [ ] Song select
-  - [ ] Ranking screen
-  - [ ] CTB ✕ 2
-  - [ ] STD ✕ 3
+- [x] Take screenshots
+  - [x] Fail screen
+  - [x] Pause screen
+  - [x] Mods
+  - [x] Song select (with mode selection open)
+  - [x] Song select
+  - [x] Ranking screen
+  - [x] CTB ✕ 2
+  - [x] STD ✕ 3
   - [ ] Spinner
